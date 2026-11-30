@@ -69,10 +69,11 @@ a {
 }
 
 .brand img {
-  height: 65px;
-  width: auto;
-  max-width: 250px;
+  width: 190px;
+  height: auto;
+  max-width: none;
   object-fit: contain;
+
 }
 
 .main-nav {
@@ -604,9 +605,10 @@ a {
   }
 
   .brand img {
-    height: 55px;
-  width: auto;
-  max-width: 200px;
+   width: 155px;
+    height: auto;
+    max-width: none;
+ 
 
   }
 
