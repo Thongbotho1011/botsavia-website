@@ -63,16 +63,14 @@ a {
 }
 
 .brand {
-    display: flex;
-    align-items: center;
     flex-shrink: 0;
 }
 
 .brand img {
-  width: 190px;
-  height: auto;
-  max-width: none;
-  object-fit: contain;
+  display: block;
+  width: 220px !important;
+  height: auto !important;
+  max-width: none !important;
 
 }
 
@@ -605,11 +603,7 @@ a {
   }
 
   .brand img {
-   width: 155px;
-    height: auto;
-    max-width: none;
- 
-
+    width: 170px !important;
   }
 
   .menu-toggle {
