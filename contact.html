@@ -1,204 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Botsavia Consultancy in Botswana for aviation consultancy and advisory enquiries.">
+  <title>Contact Us | Botsavia Consultancy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>BotsAvia | Contact</title>
+<header class="site-header">
+  <div class="container nav-container">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Botsavia Consultancy logo">
+    </a>
 
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
-    </head>
-    <body>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 
-        <header class="header">
-            <div class="container">
-                <div class="nav-wrapper">
-                    <a href="index.html" class="logo">
-                        <img src="images/logo.png" alt="BotsAvia Consulting Logo" class="logo-img">
-                    </a>
-    
+    <nav class="main-nav">
+      <a href="index.html">Overview</a>
+      <a href="expertise.html">Our Expertise</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html" class="nav-contact active">Contact Us</a>
+    </nav>
+  </div>
+</header>
 
-                <nav class="nav" id="main-nav">
-                    <a href="index.html" class="nav-link active">Overview</a>
-                    <a href="expertise.html" class="nav-link">Expertise</a>
-                    <a href="expertise.html#training" class="nav-link">Training</a>
-                    <a href="contact.html#careers" class="nav-link">Careers</a>
-                    <a href="contact.html" class="nav-link">Contact</a>
-                </nav>
+<main>
 
-               <a href="contact.html" class="btn-primary">
-                Schedule A Consultation
-               </a>
+  <!-- CONTACT HERO IMAGE: assets/hero-contact.jpg -->
+  <section class="hero">
+    <img src="images/contact-herojpg" alt="Aviation professionals connecting and collaborating" class="hero-image">
+    <div class="hero-overlay"></div>
 
-                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-                    <span></span><span></span><span></span>
-                </button>
+    <div class="container hero-content">
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h1>Let's Start a<br><span>Conversation.</span></h1>
+      <p>
+        Whether you have an enquiry, a project or a potential collaboration
+        in mind, we would be pleased to hear from you.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact-form" class="btn btn-primary">Send an Enquiry</a>
+        <a href="expertise.html" class="btn btn-outline">Our Expertise</a>
+      </div>
+    </div>
+  </section>
 
-            </div>
-            </div>
-            </header>
-    
+  <section class="section-padding">
+    <div class="container contact-grid">
 
-        <section class="hero">
-            <div class="hero-bg">
-            <img src="images/contact-plane.jpg" alt="Contact BotsAvia">
-            </div>
+      <div class="contact-details">
+        <span class="eyebrow">CONTACT BOTSAVIA</span>
+        <h2>We'd Like to Hear From You.</h2>
 
+        <p>
+          Get in touch with our team to discuss your aviation consultancy
+          requirements, professional enquiries or collaboration opportunities.
+        </p>
 
-            <div class="hero-content">
-            <div class="container">
-                <div class="hero-text">
+        <div class="contact-item">
+          <img src="assets/phone-icon.png" alt="" class="contact-icon">
+          <div>
+            <h3>Telephone</h3>
+            <a href="tel:+26776114379">+267 76114379</a>
+          </div>
+        </div>
 
-            <h1>Let's Start<br>The Conversation</h1>
-            <p class="hero-subtitle">We'd love to hear from you! Our team is ready to support your aviation goals.</p>
-            </div>
+        <div class="contact-item">
+          <img src="assets/email-icon.png" alt="" class="contact-icon">
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:info@botsavia.com">info@botsavia.com</a>
+          </div>
+        </div>
 
-            </div>
-            </div>
-            </section>
+        <div class="contact-item">
+          <img src="assets/location-icon.png" alt="" class="contact-icon">
+          <div>
+            <h3>Location</h3>
+            <p>Botswana</p>
+          </div>
+        </div>
+      </div>
 
-        <section class="contact-section">
-                <div class="container">
+      <div class="form-card" id="contact-form">
+        <span class="eyebrow">SEND AN ENQUIRY</span>
+        <h2>How Can We Help?</h2>
+        <p class="form-intro">Send us a message and we'll get back to you.</p>
 
-                    <div class="contact-grid">
-                        <div class="contact-info">
-                        <h3>CONTACT US</h3>
+        <form action="https://formsubmit.co/info@botsavia.com" method="POST">
+          <input type="hidden" name="_subject" value="Website Enquiry - Botsavia Consultancy">
+          <input type="hidden" name="_captcha" value="true">
 
-                    <div class="info-item">
-                    <img src="icons/phone-call.png" alt="Phone" class="info-icon">
-                    <div><strong>Phone</strong><br>+267 76 114 379</div>
-                     </div>
+          <label for="contact-name">Full Name *</label>
+          <input type="text" id="contact-name" name="Full Name" required>
 
-                     <div class="info-item">
-                        <img src="icons/email.png" alt="Email" class="info-icon">
-                        <div><strong>Email</strong><br>info@botsavia.com</div>
-                    </div>
+          <label for="contact-email">Email Address *</label>
+          <input type="email" id="contact-email" name="Email" required>
 
-                    <div class="info-item">
-                        <img src="icons/internet.png" alt="Website" class="info-icon">
-                    <div><strong>Website</strong><br>www.botsavia.co.bw</div>
-                    </div>
-                    
-                    <div class="info-item">
-                        <img src="icons/location.png" alt="Location" class="info-icon">
-                        <div><strong>Address</strong><br>Gaborone, Botswana</div>
-                    </div>
+          <label for="contact-phone">Telephone Number</label>
+          <input type="tel" id="contact-phone" name="Telephone">
 
-                    </div>
+          <label for="contact-organisation">Organisation</label>
+          <input type="text" id="contact-organisation" name="Organisation">
 
-                    <div class="contact-form-container">
-                        <h3>Send Us A Message</h3>
-                        <form action="#" method="POST">
+          <label for="contact-subject">Enquiry Type *</label>
+          <select id="contact-subject" name="Enquiry Type" required>
+            <option value="">Select an enquiry type</option>
+            <option>Consultancy Services</option>
+            <option>Business Collaboration</option>
+            <option>Training & Development</option>
+            <option>Careers & Opportunities</option>
+            <option>General Enquiry</option>
+            <option>Other</option>
+          </select>
 
-                        <div class="form-row"><input type="text" placeholder="Full Name" required></div>
-                        <div class="form-row"><input type="email" placeholder="Email Address" required></div>
-                        <div class="form-row"><input type="text" placeholder="Organization"></div>
-                        <div class="form-row"><textarea placeholder="Your Message" rows="6" required></textarea></div>
+          <label for="contact-message">Your Message *</label>
+          <textarea id="contact-message" name="Message" rows="5"
+            placeholder="How can we assist you?" required></textarea>
 
-                        <button type="submit" class="btn-primary">
-                            SEND MESSAGE
-                        </button>
+          <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+        </form>
+      </div>
 
-                        </form>
+    </div>
+  </section>
 
-                    </div>
+</main>
 
-                    </div>
-                    </div>
+<footer class="site-footer">
+  <div class="container footer-content">
+    <div>
+      <img src="images/logo.png" alt="Botsavia Consultancy logo" class="footer-logo">
+      <p>Aviation insight. Practical solutions. Progress.</p>
+    </div>
 
-        </section>
+    <div class="footer-links">
+      <a href="index.html">Overview</a>
+      <a href="expertise.html">Our Expertise</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </div>
 
-        <section class="careers" id="careers">
-            <div class="container">
-                <div class="careers-content">
-                    <div class="careers-text">
-                        <h2>Join The BotsAvia Network</h2>
-                        <p>We are always looking for talented, driven and value-aligned professionals who are passionate about advancing aviaion in Africa and beyond.</p>
-                        <a href="#" class="btn-secondary">RECRUITMENT</a>
-                    </div>
-                    <div class="careers-image">
-                        <img src="images/careers.jpg" alt="Join our team">
-                    </div>
-                </div>
-            </div>
-        </section>
+    <p class="copyright">© <span class="year"></span> Botsavia Consultancy. All rights reserved.</p>
+  </div>
+</footer>
 
-        <footer class="footer">
-            <div class="container">
-                <div class="footer-grid">
-
-                    <div>
-                        <a href="index.html" class="logo">
-                        <img src="images/logo.png" alt="Logo" class="logo-img">
-                        </a>
-                        <p class="footer-desc">Strategic aviation advisory solutions built on insight, integrity and a commitment to excellence.</p>
-                    </div>
-
-                    <div>
-                        <h4>QUICK LINKS</h4>
-                        <a href="index.html">Overview</a>
-                        <a href="expertise.html">Expertise</a>
-                        <a href="expertise.html#training">Training</a>
-                        <a href="contact.html#careers">Careers</a>
-                        <a href="contact.html">Contact</a>
-                    </div>
-                    
-                    <div>
-                        <h4>EXPERTISE AREAS</h4>
-                        <a href="expertise.html">Airline Advisory</a>
-                        <a href="expertise.html">Airport Advisory</a>
-                        <a href="expertise.html">Regulatory Compliance</a>
-                        <a href="expertise.html">Safety Management</a>
-                        <a href="expertise.html#training">Aviation Training</a>
-                        <a href="expertise.html">Business Aviation</a>
-                    </div>
-
-                    <div>
-                        <h4>Contact Us</h4>
-                        <div class="contact-item">
-                            <img src="icons/phone-call.png" alt="" class="footer-icon">
-                            +267 76 114 379
-                        </div>
-                        
-                           <div class="contact-item">
-                            <img src="icons/email.png" alt="" class="footer-icon">
-                            info@botsavia.co.bw
-                           </div>
-                
-                            <div class="contact-item">
-                                <img src="icons/location.png" alt="" class="footer-icon">
-                            Gaborone, Botswana
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="social-media">
-                        <a href="#" class="social-icon"><img src="icons/facebook.png" alt="Facebook"></a>
-                        <a href="#" class="social-icon"><img src="icons/instagram.png" alt="Instagram"></a>
-                        <a href="#" class="social-icon"><img src="icons/whatsapp.png" alt="WhatsApp"></a>
-                    </div>
-
-                    <div class="footer-bottom">
-                       <p>&copy; 2026 BotsAvia Consulting | All Rights Reserved</p>
-                    </div>
-                    </div>
-                </footer>
-
-                    
-        <script>
-            const hamburger = document.getElementById('hamburger');
-            const nav = document.getElementById('main-nav');
-
-            hamburger.addEventListener('click', () => {
-                nav.classList.toggle('active');
-                hamburger.classList.toggle('active');
-
-            });
-
-        </script>
-
-    </body>
+<script src="script.js"></script>
+</body>
 </html>

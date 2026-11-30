@@ -1,214 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>BotsAvia| Expertise</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the aviation consultancy and advisory services offered by Botsavia Consultancy.">
+  <title>Our Expertise | Botsavia Consultancy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
-    </head>
-    <body>
+<header class="site-header">
+  <div class="container nav-container">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Botsavia Consultancy logo">
+    </a>
 
-<header class="header">
-            <div class="container">
-                <div class="nav-wrapper">
-                    <a href="index.html" class="logo">
-                        <img src="images/logo.png" alt="BotsAvia Consulting Logo" class="logo-img">
-                    </a>
-    
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 
-                <nav class="nav" id="main-nav">
-                    <a href="index.html" class="nav-link active">Overview</a>
-                    <a href="expertise.html" class="nav-link">Expertise</a>
-                    <a href="expertise.html#training" class="nav-link">Training</a>
-                    <a href="contact.html#careers" class="nav-link">Careers</a>
-                    <a href="contact.html" class="nav-link">Contact</a>
-                </nav>
+    <nav class="main-nav">
+      <a href="index.html">Overview</a>
+      <a href="expertise.html" class="active">Our Expertise</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html" class="nav-contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
 
-               <a href="contact.html" class="btn-primary">
-                Schedule A Consultation
-               </a>
+<main>
 
-                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-                    <span></span><span></span><span></span>
-                </button>
+  <!-- EXPERTISE HERO IMAGE: assets/hero-expertise.jpg -->
+  <section class="hero">
+    <img src="images/expertise-hero.jpg" alt="Aviation expertise and operations" class="hero-image">
+    <div class="hero-overlay"></div>
 
-            </div>
-            </div>
-            </header>
-        
+    <div class="container hero-content">
+      <span class="eyebrow">OUR CAPABILITIES</span>
+      <h1>Expertise That<br><span>Moves Aviation Forward.</span></h1>
+      <p>
+        Professional insight and practical advisory support across
+        key areas of the aviation industry.
+      </p>
+      <div class="hero-buttons">
+        <a href="#services" class="btn btn-primary">Explore Our Services</a>
+        <a href="contact.html" class="btn btn-outline">Make an Enquiry</a>
+      </div>
+    </div>
+  </section>
 
-        <section class="hero">
-            <div class="hero-bg">
-            <img src="images/services-plane.jpg" alt="Aviation Services">
-            </div>
+  <section class="section-padding" id="services">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">OUR SERVICES</span>
+        <h2>Supporting the Aviation Ecosystem</h2>
+        <p>
+          We provide consultancy and advisory support to aviation
+          organisations, businesses and professionals.
+        </p>
+      </div>
 
-            <div class="hero-content">
-            <div class="container">
-                    <div class="hero-text">
+      <div class="expertise-grid">
 
-                <h1>
-                    Advisory Services Across<br>The Aviation Ecosystem
-                </h1>
-                <p class="hero-subtitle">
-                    We deliver strategic aviation consultancy and operational support to help organizations improve safety, ensure compliance and drive sustainable growth.
-                </p>
+        <article class="expertise-card">
+          <img src="images/safety.jpg"Aviation safety and compliance">
+          <div class="expertise-card-content">
+            <span class="service-number">01</span>
+            <h3>Aviation Safety & Compliance</h3>
+            <p>
+              Advisory support relating to aviation safety practices,
+              regulatory awareness, compliance frameworks and operational standards.
+            </p>
+          </div>
+        </article>
 
-                </div>
+        <article class="expertise-card">
+          <img src="images/airports.jpg" alt="Airport and aviation operations">
+          <div class="expertise-card-content">
+            <span class="service-number">02</span>
+            <h3>Airport & Aviation Operations</h3>
+            <p>
+              Support for operational planning, process improvement,
+              airport activities and aviation service delivery.
+            </p>
+          </div>
+        </article>
 
-                </div>
+        <article class="expertise-card">
+          <img src="images/business.jpg" alt="Aviation strategy and business development">
+          <div class="expertise-card-content">
+            <span class="service-number">03</span>
+            <h3>Strategy & Business Development</h3>
+            <p>
+              Strategic advisory, business planning, opportunity assessment
+              and development support for aviation-related initiatives.
+            </p>
+          </div>
+        </article>
 
-            </div>
-            </section>
+        <article class="expertise-card">
+          <img src="images/airlines.jpg" alt="Aviation technical advisory">
+          <div class="expertise-card-content">
+            <span class="service-number">04</span>
+            <h3>Technical Advisory</h3>
+            <p>
+              Technical research, project support and informed guidance
+              on aviation-related systems, infrastructure and initiatives.
+            </p>
+          </div>
+        </article>
 
-                <section class="services">
-                    <div class="container">
-                        <div class="grid-3">
+        <article class="expertise-card">
+          <img src="images/training.jpg" alt="Aviation training and professional development">
+          <div class="expertise-card-content">
+            <span class="service-number">05</span>
+            <h3>Training & Professional Development</h3>
+            <p>
+              Learning, skills development and professional capacity-building
+              opportunities for aviation professionals and organisations.
+            </p>
+          </div>
+        </article>
 
-                        <div class="service-card">
-                <img src="images/airlines.jpg" alt="Airline Advisory" class="service-img">
-                <div class="service-content">
-                <h3>Airline Advisory</h3>
-                <p>Supporting airlines with operational readiness, performance improvement, route development, cost efficiency and regulatory compliance.</p>
-                </div>
-                </div>
+        <article class="expertise-card">
+          <img src="images/regulatory.jpg" alt="Aviation research and industry advisory">
+          <div class="expertise-card-content">
+            <span class="service-number">06</span>
+            <h3>Research & Industry Advisory</h3>
+            <p>
+              Industry research, information analysis and advisory support
+              to inform aviation decisions and future development.
+            </p>
+          </div>
+        </article>
 
+      </div>
+    </div>
+  </section>
 
-            <div class="service-card">
-            <img src="images/airports.jpg" alt="Airport Advisory" class="service-img">
-            <div class="service-content">
-                <h3>Airport Advisory</h3>
-                <p>Enhancing airport operations,safety, infrastructure planning, certification efficiency and regulatory compliance. </p>
-            </div>
-            </div>
+  <section class="cta-section">
+    <div class="container cta-content">
+      <div>
+        <span class="eyebrow">YOUR NEXT STEP</span>
+        <h2>Let's discuss your aviation needs.</h2>
+        <p>Connect with us to explore a potential project or collaboration.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary">Contact Us</a>
+    </div>
+  </section>
 
-            <div class="service-card">
-            <img src="images/regulatory.jpg" alt="Regulatory Compliance" class="service-img">
-            <div class="service-content">
-                <h3>Regulatory Compliance</h3>
-                <p>Helping organizations navigate aviation regulations, certification processes, audits and compliance obligations.</p>
-            </div>
-            </div>
-            </div>
+</main>
 
-            <div class="grid-3" style="margin-top: 3rem;">
-            <div class="service-card">
-                <img src="images/safety.jpg" alt="Safety Management Systems" class="service-img">
-                <div class="service-content">
-                <h3>Safety Management Systems</h3>
-                <p>Designing and implementing effective SMS frameworks that promote a strong safety culture and risk management.</p>
-            </div>
-            </div>
+<footer class="site-footer">
+  <div class="container footer-content">
+    <div>
+      <img src="images/logo.png" alt="Botsavia Consultancy logo" class="footer-logo">
+      <p>Aviation insight. Practical solutions. Progress.</p>
+    </div>
 
-            <div class="service-card" id="training">
-                <img src="images/training.jpg" alt="Training" class="service-img">
-                <div class="service-content">
-                <h3>Aviation Training</h3>
-                <p>Delivering customized training programs that build skills, knowledge and operational competence across your organization.</p>
-            </div>
-            </div>
+    <div class="footer-links">
+      <a href="index.html">Overview</a>
+      <a href="expertise.html">Our Expertise</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </div>
 
-            <div class="service-card">
-                <img src="images/business.jpg" alt="Business Aviation" class="service-img">
-                <div class="service-content">
-                    <h3>Business Aviation</h3>
-                    <p>Advising business aviation operators on compliance, operations, safety and strategic  growth.</p>
-                </div>
-            </div>
+    <p class="copyright">© <span class="year"></span> Botsavia Consultancy. All rights reserved.</p>
+  </div>
+</footer>
 
-
-            </div>
-
-        </div>
-
-        </section>
-
-        <section class="training">
-            <div class="container">
-                <div class="training-banner">
-                    <h2>Let's Build Capability Together</h2>
-                    <p>We partner with organizations to strengthen people,systems and processes through practical, high-impact training.</p>
-                    <a href="contact.html" class="btn-primary">DISCUSS TRAINING REQUIREMENTS</a>
-                </div>
-            </div>
-        </section>
-
-         <footer class="footer">
-            <div class="container">
-                <div class="footer-grid">
-
-                    <div>
-                        <a href="index.html" class="logo">
-                        <img src="images/logo.png" alt="Logo" class="logo-img">
-                        </a>
-                        <p class="footer-desc">Strategic aviation advisory solutions built on insight, integrity and a commitment to excellence.</p>
-                    </div>
-
-                    <div>
-                        <h4>QUICK LINKS</h4>
-                        <a href="index.html">Overview</a>
-                        <a href="expertise.html">Expertise</a>
-                        <a href="expertise.html#training">Training</a>
-                        <a href="contact.html#careers">Careers</a>
-                        <a href="contact.html">Contact</a>
-                    </div>
-                    
-                    <div>
-                        <h4>EXPERTISE AREAS</h4>
-                        <a href="expertise.html">Airline Advisory</a>
-                        <a href="expertise.html">Airport Advisory</a>
-                        <a href="expertise.html">Regulatory Compliance</a>
-                        <a href="expertise.html">Safety Management</a>
-                        <a href="expertise.html#training">Aviation Training</a>
-                        <a href="expertise.html">Business Aviation</a>
-                    </div>
-
-                    <div>
-                        <h4>Contact Us</h4>
-                        <div class="contact-item">
-                            <img src="icons/phone-call.png" alt="" class="footer-icon">
-                            +267 76 114 379
-                        </div>
-                        
-                           <div class="contact-item">
-                            <img src="icons/email.png" alt="" class="footer-icon">
-                            info@botsavia.co.bw
-                           </div>
-                
-                            <div class="contact-item">
-                                <img src="icons/location.png" alt="" class="footer-icon">
-                            Gaborone, Botswana
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="social-media">
-                        <a href="#" class="social-icon"><img src="icons/facebook.png" alt="Facebook"></a>
-                        <a href="#" class="social-icon"><img src="icons/instagram.png" alt="Instagram"></a>
-                        <a href="#" class="social-icon"><img src="icons/whatsapp.png" alt="WhatsApp"></a>
-                    </div>
-
-                    <div class="footer-bottom">
-                       <p>&copy; 2026 BotsAvia Consulting | All Rights Reserved</p>
-                    </div>
-                    </div>
-                </footer>
-
-                    
-        <script>
-            const hamburger = document.getElementById('hamburger');
-            const nav = document.getElementById('main-nav');
-
-            hamburger.addEventListener('click', () => {
-                nav.classList.toggle('active');
-                hamburger.classList.toggle('active');
-
-            });
-
-        </script>
-
-    </body>
+<script src="script.js"></script>
+</body>
 </html>

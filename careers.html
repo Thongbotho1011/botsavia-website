@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore career and collaboration opportunities with Botsavia Consultancy.">
+  <title>Careers | Botsavia Consultancy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Botsavia Consultancy logo">
+    </a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav">
+      <a href="index.html">Overview</a>
+      <a href="expertise.html">Our Expertise</a>
+      <a href="careers.html" class="active">Careers</a>
+      <a href="contact.html" class="nav-contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- CAREERS HERO IMAGE: assets/hero-careers.jpg -->
+  <section class="hero">
+    <img src="images/careers-hero.jpg" alt="Aviation professionals building their careers" class="hero-image">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <span class="eyebrow">CAREERS & OPPORTUNITIES</span>
+      <h1>Be Part of the<br><span>Future of Aviation.</span></h1>
+      <p>
+        We welcome talented, motivated and forward-thinking individuals
+        who are passionate about aviation and professional excellence.
+      </p>
+      <div class="hero-buttons">
+        <a href="#application" class="btn btn-primary">Submit Your CV</a>
+        <a href="contact.html" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container careers-grid">
+
+      <div class="careers-copy">
+        <span class="eyebrow">JOIN OUR NETWORK</span>
+        <h2>Bring Your Expertise on Board.</h2>
+
+        <p>
+          Botsavia Consultancy is interested in connecting with aviation
+          professionals, consultants, specialists and emerging talent.
+        </p>
+
+        <p>
+          Whether you have experience in aviation operations, safety,
+          compliance, technical services, research, administration or
+          another related field, we welcome you to introduce yourself.
+        </p>
+
+        <p>
+          Submit your details and CV for consideration when relevant
+          opportunities, projects or collaborations arise.
+        </p>
+
+        <div class="careers-note">
+          <h3>What happens next?</h3>
+          <p>
+            Your application will be submitted to our team for review.
+            We may contact you if your background matches a current
+            or future opportunity.
+          </p>
+        </div>
+      </div>
+
+      <div class="form-card" id="application">
+        <span class="eyebrow">EXPRESS YOUR INTEREST</span>
+        <h2>Submit Your Application</h2>
+        <p class="form-intro">Complete the form below and attach your CV.</p>
+
+        <form action="https://formsubmit.co/info@botsavia.com"
+              method="POST" enctype="multipart/form-data">
+
+          <input type="hidden" name="_subject" value="New Careers Application - Botsavia Consultancy">
+          <input type="hidden" name="_captcha" value="true">
+
+          <label for="applicant-name">Full Name *</label>
+          <input type="text" id="applicant-name" name="Full Name" required>
+
+          <label for="applicant-email">Email Address *</label>
+          <input type="email" id="applicant-email" name="Email" required>
+
+          <label for="applicant-phone">Telephone Number *</label>
+          <input type="tel" id="applicant-phone" name="Telephone" required>
+
+          <label for="applicant-location">Country / Location</label>
+          <input type="text" id="applicant-location" name="Location">
+
+          <label for="applicant-field">Area of Expertise / Interest *</label>
+          <select id="applicant-field" name="Area of Expertise" required>
+            <option value="">Select an area</option>
+            <option>Aviation Safety & Compliance</option>
+            <option>Airport & Aviation Operations</option>
+            <option>Strategy & Business Development</option>
+            <option>Technical Advisory</option>
+            <option>Training & Professional Development</option>
+            <option>Research & Industry Advisory</option>
+            <option>Administration & Support</option>
+            <option>Other</option>
+          </select>
+
+          <label for="applicant-message">Tell Us About Yourself *</label>
+          <textarea id="applicant-message" name="Introduction" rows="5"
+            placeholder="Introduce yourself, your experience and the opportunities you are interested in."
+            required></textarea>
+
+          <label for="applicant-cv">Attach Your CV *</label>
+          <input type="file" id="applicant-cv" name="attachment"
+            accept=".pdf,.doc,.docx" required>
+          <small class="file-note">Accepted formats: PDF, DOC or DOCX. File-size limits depend on the form service.</small>
+
+          <button type="submit" class="btn btn-primary form-submit">Submit Application</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <div>
+      <img src="images/logo.png" alt="Botsavia Consultancy logo" class="footer-logo">
+      <p>Aviation insight. Practical solutions. Progress.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="index.html">Overview</a>
+      <a href="expertise.html">Our Expertise</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <p class="copyright">© <span class="year"></span> Botsavia Consultancy. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
