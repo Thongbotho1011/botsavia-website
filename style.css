@@ -1,12 +1,15 @@
 :root {
-  --navy: #102b46;
-  --blue: #176a9b;
-  --orange: #ed861f;
-  --black: #171a1e;
-  --white: #ffffff;
-  --light: #f4f6f8;
+  /* PRIMARY BRAND COLOURS */
+  --navy: #102B46;
+  --blue: #269BC8;
+  --orange: #D94B3A;
+
+  /* NEUTRAL COLOURS */
+  --black: #171A1E;
+  --white: #FFFFFF;
+  --light: #F4F6F8;
   --grey: #687582;
-  --border: #dce2e8;
+  --border: #DCE2E8;
 }
 
 * {
