@@ -86,7 +86,7 @@ a {
 .main-nav a {
   font-size: 14px;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--blue);
   transition: 0.3s;
 }
 
@@ -96,7 +96,7 @@ a {
 }
 
 .main-nav .nav-contact {
-  background: var(--navy);
+  background: var(--blue);
   color: var(--white);
   padding: 11px 21px;
   border-radius: 4px;
